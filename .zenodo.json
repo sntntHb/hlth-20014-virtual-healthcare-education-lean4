@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20014: Immersive Virtual Learning Environments for Healthcare Education",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20014: Immersive Virtual Learning Environments for Healthcare Education (Kapralos, Cureus 2024)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "medical-education",
+    "virtual-simulation",
+    "health-workforce",
+    "hlth-20014"
+  ]
+}
