@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20014: Immersive Virtual Learning Environments for Healthcare Education"
+title: "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20014: Immersive Virtual Learning Environments for Healthcare Education"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20014-virtual-healthcare-education-lean4"
 license: MIT
 version: "1.0.0"
